@@ -34,7 +34,7 @@ let
   sources = {
     x86_64-linux = {
       arch = "x64";
-      hash = "sha256-4UNt5elYvTL/gElq/4JtfU5c2/Qol6Je4rfKiEElK1o=";
+      hash = "sha256-YWKO/3neS2zZxADpgS2mUC8FHcvN5/RIUY88BUV4DjQ=";
     };
     aarch64-linux = {
       arch = "arm64";
@@ -47,7 +47,7 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "rscode";
-  version = "1.151.0.6";
+  version = "1.151.0.7";
 
   src = fetchurl {
     url = "https://github.com/rokartur/rscode/releases/download/v${finalAttrs.version}/RSCode-${finalAttrs.version}-linux-${source.arch}.tar.gz";
